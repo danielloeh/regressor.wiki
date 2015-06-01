@@ -16,5 +16,5 @@ In case you want to versionize your testcase configuration (sites.json), The eas
 
 4. run regressor
 
-    cd regressor
-    ./run.sh ../sites.json
+    `cd regressor`
+    `./run.sh ../sites.json`
