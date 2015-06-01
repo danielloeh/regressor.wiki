@@ -2,8 +2,9 @@ In case you want to versionize your testcase configuration (sites.json), The eas
 
 1. Create a new local repository:
 
-    git init my_regressor_config
-    cd my_regressor_config
+    `git init my_regressor_config`
+
+    `cd my_regressor_config`
     
 2. Add regressor as submodule:
 
