@@ -12,9 +12,11 @@ In case you want to versionize your testcase configuration (sites.json), The eas
 3. Create your own testcase config
 
     `mv ./regressor/sites.example.json ./sites.json`
+
     *modify*
 
 4. run regressor
 
     `cd regressor`
+
     `./run.sh ../sites.json`
